@@ -1,0 +1,16 @@
+class Solution {
+public:
+    int minElement(vector<int>& nums) {
+        int ans = INT_MAX;   // starting me bahut bada no taki first sum chhota lage
+        for(int x : nums){
+            int sum = 0;   // x ke digits ko nikal kar jodna 
+
+            while(x>0){
+                sum += x % 10;  // last digit ko add karna  
+                x /= 10 ;       // last digit remove karna 
+            }
+            ans = min(ans, sum);  // abhi takk ka sabse small sum ko update kiya hu 
+        }
+        return ans;
+    }
+};
