@@ -1,0 +1,15 @@
+class Solution {
+public:
+    int findClosest(int x, int y, int z) {
+        int p1 = abs(x - z); // person 1 ke kadam
+        int p2 = abs(y - z); // person 2 ke kadam
+
+        if (p1 < p2) {  
+            return 1;     // person 1 pas me hai
+        } else if (p2 < p1) {
+            return 2;     // person 2 pas me hai 
+        } else {
+            return 0;     // dono barabar duri pe hai 
+        }
+    }
+};
